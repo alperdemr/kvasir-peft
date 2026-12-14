@@ -1,0 +1,13 @@
+# Makaledeki deneylerde kullanılan sürümler (Tablo 4). Python 3.12 önerilir.
+# Kurulum:  pip install -r requirements.txt
+#
+# GPU için PyTorch'u kendi CUDA sürümünüze uygun kurmanız gerekebilir:
+#   https://pytorch.org/get-started/locally/
+torch==2.10.0
+torchvision          # torch 2.10.0 ile uyumlu sürüm otomatik seçilir
+transformers==4.44.2 # Adapter ve VPT kodu bu sürümün ViT iç yapısına göre yazıldı
+peft==0.13.0
+scikit-learn==1.6.1
+numpy
+pillow
+matplotlib
